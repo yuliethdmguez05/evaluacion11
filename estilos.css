@@ -1,0 +1,15 @@
+.tabla{
+display: grid;
+grid-template-columns: repeat(9,1fr);
+grid-template-rows: repeat(3,1fr);
+height: 400px;
+width: 100%;
+}
+.cuadro{
+display: grid;
+/* align-items: center; */
+justify-content: center;
+justify-items:center ;
+grid-row: 6;
+grid-column: 2 ;
+}
